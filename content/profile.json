@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://yichen-long.github.io/",
-  "updated": "2026-10-29",
+  "updated": "2026-11-30",
   "name": "Yichen Long",
   "chineseName": "龙羿辰",
   "authorNames": [
@@ -82,6 +82,30 @@
     ],
     "journal": [],
     "preprints": [
+      {
+        "id": "P2",
+        "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+        "authors": [
+          "Yichen Long",
+          "Xiaoyu Hao",
+          "Hongyang Pan",
+          "Jianyi Cheng",
+          "Chen Bai",
+          "Keren Zhu"
+        ],
+        "venue": "arXiv:2611.35524 [cs.AR]",
+        "year": 2026,
+        "order": 2,
+        "status": "Preprint",
+        "url": "https://arxiv.org/abs/2611.35524",
+        "note": "",
+        "links": [
+          {
+            "label": "PDF",
+            "url": "https://arxiv.org/pdf/2611.35524"
+          }
+        ]
+      },
       {
         "id": "P1",
         "title": "AnalogScout: Simulation-Efficient PVT-Aware Analog Sizing with LLM Agents",
