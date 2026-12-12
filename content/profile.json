@@ -42,7 +42,15 @@
   ],
   "researchInterests": [
     {
-      "name": "3D Integrated Circuits (3D-ICs)",
+      "name": "3D-IC Design Methodology",
+      "description": ""
+    },
+    {
+      "name": "High Bandwidth Memory (HBM) Design and Process Technology",
+      "description": ""
+    },
+    {
+      "name": "Computing System Design, Manufacturing, and Verification under Process or Hardware Constraints",
       "description": ""
     },
     {

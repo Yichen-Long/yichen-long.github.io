@@ -24,7 +24,15 @@
   ],
   "researchInterests": [
     {
-      "name": "三维集成电路（3D-IC）",
+      "name": "3D-IC 设计方法学",
+      "description": ""
+    },
+    {
+      "name": "HBM 设计与工艺",
+      "description": ""
+    },
+    {
+      "name": "工艺或硬件受限情况下的算力设计、生产与验证",
       "description": ""
     },
     {
