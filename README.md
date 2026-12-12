@@ -6,7 +6,8 @@
 
 ## 填写内容
 
-- **修改网页实际内容：** 编辑 [content/profile.json](content/profile.json)。
+- **修改英文主页内容：** 编辑 [content/profile.json](content/profile.json)（论文列表、日期、邮箱和链接默认同步给中文页）。
+- **修改中文主页内容：** 编辑 [content/profile.zh.json](content/profile.zh.json)，构建输出至 `/zh/`，页面右上角支持 `EN / 中文` 切换。
 - **写 Blog：** 查看 [BLOG_GUIDE.md](BLOG_GUIDE.md)，复制 [文章模板](content/posts/_template.md) 开始写作。
 - **头像：** 放入 `public/assets/portrait.jpg`，设置 `portrait` 为 `assets/portrait.jpg`。
 - **CV / Paper / Slides：** 放入 `public/files/`，链接写成 `files/文件名.pdf`。建议使用英文文件名。

@@ -1,0 +1,107 @@
+{
+  "name": "龙羿辰",
+  "englishName": "Yichen Long",
+  "role": "博士研究生",
+  "university": {
+    "name": "复旦大学",
+    "url": "https://www.fudan.edu.cn/"
+  },
+  "department": {
+    "name": "",
+    "url": ""
+  },
+  "program": "复旦大学—张江国家实验室联合培养项目",
+  "lab": {
+    "name": "CODA Lab",
+    "url": "https://krz.engineer/"
+  },
+  "advisor": {
+    "name": "朱可人 教授",
+    "url": "https://krz.engineer/keren/"
+  },
+  "biography": [
+    "复旦大学博士研究生，师从 CODA Lab 朱可人教授。2026 年秋季入学，隶属复旦大学—张江国家实验室联合培养项目。本科毕业于上海交通大学微电子科学与技术专业（2026 年获学士学位）。"
+  ],
+  "researchInterests": [
+    {
+      "name": "三维集成电路（3D-IC）",
+      "description": ""
+    },
+    {
+      "name": "大语言模型驱动的电路设计（LLM-Driven Circuit Design）",
+      "description": ""
+    }
+  ],
+  "publicationTitles": {
+    "C1": "HEALSound：心肺音医学教育与标注",
+    "P2": "逻辑上直立式 DRAM：面向带宽受限大语言模型推理的边缘互连存储立方体",
+    "P1": "AnalogScout：基于大语言模型智能体的高仿真效率 PVT 感知模拟电路尺寸优化"
+  },
+  "education": [
+    {
+      "degree": "博士研究生",
+      "field": "",
+      "institution": "复旦大学",
+      "url": "https://www.fudan.edu.cn/",
+      "period": "2026.09–至今",
+      "note": "复旦大学—张江国家实验室联合培养项目"
+    },
+    {
+      "degree": "学士",
+      "field": "微电子科学与技术",
+      "institution": "上海交通大学",
+      "url": "https://www.sjtu.edu.cn/",
+      "period": "2022.09–2026.06",
+      "note": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "设计方法学与自动化实习生",
+      "organization": "上海普冉半导体有限公司",
+      "url": "https://www.puyasemi.com/",
+      "period": "2026.07–2026.09",
+      "description": "负责 Flash 存储器外围约 200 个模拟/数字单元的定制化 Liberty（.lib）建模与验证；开发一键 characterization 与历史报错自动 waiver 判定流程，将定制化建库周期由 7 天压缩至 1 天。"
+    },
+    {
+      "role": "电子工程师（实习）",
+      "organization": "上海西派埃自动化仪器仪表有限公司",
+      "url": "",
+      "period": "2022.07–2022.08；2024.09–2025.01",
+      "description": "负责某型激光测垂装置的测量算法设计，并完成某型高空作业机器人的驱动电路、PCB 设计与嵌入式固件开发，两款产品均已投入市场。"
+    }
+  ],
+  "teaching": [],
+  "awards": [
+    {
+      "title": "2026 届上海交通大学优秀毕业生",
+      "year": 2026,
+      "description": "上海交通大学校级荣誉称号。",
+      "url": ""
+    },
+    {
+      "title": "第九届全国大学生集成电路创新创业大赛 全国总决赛一等奖",
+      "year": 2025,
+      "description": "团队队长；国产 MOSFET 自动化测试系统与一站式 EDA 套件。",
+      "url": ""
+    },
+    {
+      "title": "IEEE CASS 学生设计大赛 全球冠军（World Winner）",
+      "year": 2024,
+      "description": "团队核心成员；面向多模态生理信号实时监测的可穿戴心肺健康系统。",
+      "url": "https://ieee-cas.org/post/announcement/announcing-2024-student-design-competition-winners"
+    },
+    {
+      "title": "美国大学生数学建模竞赛（ICM）Meritorious Winner（一等奖）",
+      "year": 2024,
+      "description": "全球前 ~7%。",
+      "url": ""
+    },
+    {
+      "title": "上海交通大学电院教育基金发展奖学金",
+      "year": 2024,
+      "description": "微电子科学与技术专业唯一获奖者。",
+      "url": ""
+    }
+  ]
+}
