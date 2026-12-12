@@ -1,6 +1,6 @@
 {
   "siteUrl": "https://yichen-long.github.io/",
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "name": "Yichen Long",
   "chineseName": "龙羿辰",
   "authorNames": [
@@ -146,9 +146,30 @@
       "note": ""
     }
   ],
-  "experience": [],
+  "experience": [
+    {
+      "role": "Design Methodology & Automation Intern",
+      "organization": "Puya Semiconductor",
+      "url": "https://www.puyasemi.com/",
+      "period": "Jul. 2026–Sep. 2026",
+      "description": "Built custom Liberty (.lib) modeling and verification flows for ~200 Flash peripheral analog/digital cells; developed one-click characterization with automated historical-error waiver checking, cutting custom library turnaround from 7 days to 1 day."
+    },
+    {
+      "role": "Electronics Engineering Intern",
+      "organization": "Shanghai SIPAI Automation Instrumentation Co., Ltd.",
+      "url": "",
+      "period": "Jul.–Aug. 2022; Sep. 2024–Jan. 2025",
+      "description": "Designed measurement algorithms for a laser plumb-line instrument and developed drive circuits, PCBs, and embedded firmware for an aerial-work robot; both products entered commercial deployment."
+    }
+  ],
   "teaching": [],
   "awards": [
+    {
+      "title": "Outstanding Graduate, Class of 2026, Shanghai Jiao Tong University",
+      "year": 2026,
+      "description": "University-level honor awarded upon undergraduate graduation.",
+      "url": ""
+    },
     {
       "title": "First Prize, National Finals, 9th China College IC Competition",
       "year": 2025,
@@ -160,6 +181,18 @@
       "year": 2024,
       "description": "Team member; A Wearable Cardiopulmonary Healthcare System for Real-Time Monitoring of Multi-Modal Physiological Signals.",
       "url": "https://ieee-cas.org/post/announcement/announcing-2024-student-design-competition-winners"
+    },
+    {
+      "title": "Meritorious Winner, Interdisciplinary Contest in Modeling (ICM)",
+      "year": 2024,
+      "description": "Top ~7% globally.",
+      "url": ""
+    },
+    {
+      "title": "SEIEE Education Fund Development Scholarship, Shanghai Jiao Tong University",
+      "year": 2024,
+      "description": "Sole recipient in Microelectronics.",
+      "url": ""
     }
   ]
 }
