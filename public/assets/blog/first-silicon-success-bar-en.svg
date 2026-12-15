@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" aria-labelledby="fss-en-title fss-en-desc">
+  <title id="fss-en-title">Reported First-Silicon Success Rate for IC / ASIC Projects (2024 vs 2026)</title>
+  <desc id="fss-en-desc">Horizontal bar chart showing self-reported first-silicon success rate among surveyed IC and ASIC projects dropping from 14.4% in 2024 to 5% in 2026, a decrease of 9.4 percentage points.</desc>
+  <style>
+    .t-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13.5px; font-weight: 700; fill: #24282c; }
+    .t-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11.5px; fill: #69737b; }
+    .t-year { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; font-weight: 600; fill: #24282c; font-variant-numeric: tabular-nums; }
+    .t-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .t-axis { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; fill: #7d8891; font-variant-numeric: tabular-nums; }
+    .t-delta { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11.5px; font-weight: 600; fill: #a64935; font-variant-numeric: tabular-nums; }
+  </style>
+
+  <!-- Header -->
+  <text x="20" y="24" class="t-title">Figure 2: Reported First-Silicon Success Rate (IC / ASIC)</text>
+  <text x="620" y="24" text-anchor="end" class="t-sub">Share of projects (%)</text>
+
+  <!-- Vertical gridlines (x=80 is 0%, x=540 is 20%, scale = 23 px per 1%) -->
+  <line x1="80" y1="42" x2="80" y2="136" stroke="#b9c4cd" stroke-width="1.2"/>
+  <line x1="195" y1="42" x2="195" y2="136" stroke="#eaedf0" stroke-width="1"/>
+  <line x1="310" y1="42" x2="310" y2="136" stroke="#eaedf0" stroke-width="1"/>
+  <line x1="425" y1="42" x2="425" y2="136" stroke="#eaedf0" stroke-width="1"/>
+  <line x1="540" y1="42" x2="540" y2="136" stroke="#eaedf0" stroke-width="1"/>
+
+  <!-- 2024 row (14.4% -> 331.2 px, end x = 411.2) -->
+  <text x="68" y="72" text-anchor="end" class="t-year">2024</text>
+  <rect x="80" y="52" width="460" height="28" rx="4" fill="#f3f6f8"/>
+  <rect x="80" y="52" width="331.2" height="28" rx="4" fill="#416e91"/>
+  <text x="421" y="71" class="t-val" fill="#234863">14.4%</text>
+
+  <!-- 2026 row (5.0% -> 115 px, end x = 195) -->
+  <text x="68" y="116" text-anchor="end" class="t-year">2026</text>
+  <rect x="80" y="96" width="460" height="28" rx="4" fill="#f3f6f8"/>
+  <rect x="80" y="96" width="115" height="28" rx="4" fill="#a64935"/>
+  <text x="205" y="115" class="t-val" fill="#8b3726">5%</text>
+
+  <!-- Change callout -->
+  <line x1="240" y1="110" x2="411" y2="110" stroke="#d8a296" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="411" y1="84" x2="411" y2="114" stroke="#d8a296" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="264" y="99" width="116" height="20" rx="4" fill="#fdf5f3" stroke="#e9c9c1" stroke-width="1"/>
+  <text x="322" y="113" text-anchor="middle" class="t-delta">−9.4 pct. pts.</text>
+
+  <!-- X-axis ticks -->
+  <text x="80" y="154" text-anchor="middle" class="t-axis">0%</text>
+  <text x="195" y="154" text-anchor="middle" class="t-axis">5%</text>
+  <text x="310" y="154" text-anchor="middle" class="t-axis">10%</text>
+  <text x="425" y="154" text-anchor="middle" class="t-axis">15%</text>
+  <text x="540" y="154" text-anchor="middle" class="t-axis">20%</text>
+</svg>

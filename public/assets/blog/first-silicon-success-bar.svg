@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" aria-labelledby="fss-title fss-desc">
+  <title id="fss-title">受访 IC 与 ASIC 项目一次流片成功比例对比（2024 年 vs 2026 年）</title>
+  <desc id="fss-desc">横向柱状对比图显示受访 IC 与 ASIC 项目自主汇报的一次流片成功比例从 2024 年的 14.4% 下降至 2026 年的 5%，下降 9.4 个百分点。</desc>
+  <style>
+    .t-title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif; font-size: 13.5px; font-weight: 700; fill: #24282c; }
+    .t-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif; font-size: 11.5px; fill: #69737b; }
+    .t-year { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif; font-size: 13px; font-weight: 600; fill: #24282c; font-variant-numeric: tabular-nums; }
+    .t-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif; font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .t-axis { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif; font-size: 11px; fill: #7d8891; font-variant-numeric: tabular-nums; }
+    .t-delta { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', sans-serif; font-size: 11.5px; font-weight: 600; fill: #a64935; font-variant-numeric: tabular-nums; }
+  </style>
+
+  <!-- Header -->
+  <text x="20" y="24" class="t-title">图 2：受访 IC / ASIC 项目一次流片成功比例变化</text>
+  <text x="620" y="24" text-anchor="end" class="t-sub">First-Silicon Success（%）</text>
+
+  <!-- Vertical gridlines (x=88 is 0%, x=548 is 20%, scale = 23 px per 1%) -->
+  <line x1="88" y1="42" x2="88" y2="136" stroke="#b9c4cd" stroke-width="1.2"/>
+  <line x1="203" y1="42" x2="203" y2="136" stroke="#eaedf0" stroke-width="1"/>
+  <line x1="318" y1="42" x2="318" y2="136" stroke="#eaedf0" stroke-width="1"/>
+  <line x1="433" y1="42" x2="433" y2="136" stroke="#eaedf0" stroke-width="1"/>
+  <line x1="548" y1="42" x2="548" y2="136" stroke="#eaedf0" stroke-width="1"/>
+
+  <!-- 2024 row (14.4% -> 14.4 * 23 = 331.2 px, end x = 419.2) -->
+  <text x="76" y="72" text-anchor="end" class="t-year">2024 年</text>
+  <rect x="88" y="52" width="460" height="28" rx="4" fill="#f3f6f8"/>
+  <rect x="88" y="52" width="331.2" height="28" rx="4" fill="#416e91"/>
+  <text x="429" y="71" class="t-val" fill="#234863">14.4%</text>
+
+  <!-- 2026 row (5.0% -> 5.0 * 23 = 115 px, end x = 203) -->
+  <text x="76" y="116" text-anchor="end" class="t-year">2026 年</text>
+  <rect x="88" y="96" width="460" height="28" rx="4" fill="#f3f6f8"/>
+  <rect x="88" y="96" width="115" height="28" rx="4" fill="#a64935"/>
+  <text x="213" y="115" class="t-val" fill="#8b3726">5%</text>
+
+  <!-- Change callout bracket between 203 and 419.2 at y=110 -->
+  <line x1="252" y1="110" x2="419" y2="110" stroke="#d8a296" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="419" y1="84" x2="419" y2="114" stroke="#d8a296" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="278" y="99" width="114" height="20" rx="4" fill="#fdf5f3" stroke="#e9c9c1" stroke-width="1"/>
+  <text x="335" y="113" text-anchor="middle" class="t-delta">−9.4 个百分点</text>
+
+  <!-- X-axis ticks -->
+  <text x="88" y="154" text-anchor="middle" class="t-axis">0%</text>
+  <text x="203" y="154" text-anchor="middle" class="t-axis">5%</text>
+  <text x="318" y="154" text-anchor="middle" class="t-axis">10%</text>
+  <text x="433" y="154" text-anchor="middle" class="t-axis">15%</text>
+  <text x="548" y="154" text-anchor="middle" class="t-axis">20%</text>
+</svg>

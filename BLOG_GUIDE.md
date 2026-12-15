@@ -1,71 +1,102 @@
-# Blog 写作与发布
+# Blog 写作与发布指南
 
-Blog 地址：https://yichen-long.github.io/blog/
+Blog 地址：https://yichen-long.github.io/blog/（中文入口：https://yichen-long.github.io/zh/blog/）
 
-网站已支持独立 Blog 列表页和每篇文章的独立地址，样式与学术主页一致。你可以写中文或英文，正文使用 Markdown；提交到 GitHub 后自动构建、发布。
+博客页面在学术主页的纸感与学院蓝（`#416e91`）基础上，配有独立长文排版样式（`public/assets/blog.css`）和轻量交互脚本（`public/assets/blog.js`）：
+
+- **阅读版式**：正文自动收束至 `700px` 最佳行宽，自动估算阅读时长，页顶附纯 CSS 滚动阅读进度线；正文有 2 个及以上 `## / ###` 小节时，桌面端自动在右侧生成吸顶目录（移动端自动收拢为可折叠目录）。
+- **数据表与代码块**：Markdown 表格自动渲染为学术三线表（等宽对齐数字 `tabular-nums`，窄屏可键盘横向滚动）；代码块自动带语言标识与无障碍一键复制按钮。
+- **防爬虫文末交流卡**：默认在文末生成防爬虫邮箱卡片（HTML 源码不含明文 `@`，读者点击一键复制）。
 
 ## 最简单的写作流程
 
 1. 复制 `content/posts/_template.md`。
-2. 文件改名为简短的英文名称，例如 `analog-sizing-notes.md`，仍放在 `content/posts/`。
-3. 填写顶部信息和正文。
-4. 写好后把 `draft: true` 改成 `draft: false`。
-5. 在 GitHub 保存提交，等待 Actions 完成。
+2. 改为简短英文文件名（例如 `architecture-to-silicon.md`），仍放在 `content/posts/`。
+3. 填写顶部元数据与正文。
+4. 写好后将 `draft: true` 改为 `draft: false`，先本地预览并跑校验再决定是否提交推送。
 
-文章地址由文件名决定，例如 `analog-sizing-notes.md` 发布为 `https://yichen-long.github.io/blog/analog-sizing-notes.html`。发布后尽量保留文件名，避免已有外链失效。
+> 注意：仓库为公开仓库，`draft: true` 仅控制不生成网页，提交到 Git 的源文件仍公开；未定稿建议先留在本地，定稿后再提交。
 
-## 顶部信息怎么填
+## 顶部元数据字段
 
-```text
+```yaml
 ---
 title: "文章标题"
-date: "2026-10-29"
-summary: "文章列表展示的一两句简介。"
-tags: ["EDA", "3D-IC"]
+date: "2026-12-15"
+summary: "文章列表和页首导语展示的一两句简介。"
+tags: ["EDA", "3D IC"]
 draft: true
 lang: "zh-Hans"
+pair: "english-version-slug"
+scripts: ["assets/blog/widgets/my-demo.js"]
+contact: true
 ---
 ```
 
-| 字段 | 怎么填 |
-| --- | --- |
-| `title` | 必填，文章标题；使用英文双引号包围 |
-| `date` | 必填，发布日期，格式 YYYY-MM-DD |
-| `summary` | 建议填写，文章列表的简短介绍 |
-| `tags` | 可选，用英文双引号和逗号列出标签 |
-| `draft` | 必填，`true` 不进入网站；`false` 发布 |
-| `lang` | 中文填 `zh-Hans`，英文填 `en` |
+| 字段 | 必填 | 说明 |
+| --- | --- | --- |
+| `title` | 是 | 文章标题，英文双引号包围 |
+| `date` | 是 | 发布日期，`YYYY-MM-DD` |
+| `draft` | 是 | `true` 不发布，`false` 发布 |
+| `summary` | 建议 | 列表摘要与页首导语 |
+| `tags` | 可选 | JSON 字符串数组，如 `["EDA", "SRAM"]` |
+| `lang` | 可选 | 中文填 `zh-Hans`，英文填 `en`（默认 `zh-Hans`） |
+| `pair` | 可选 | 对应另一语言版本的文章文件名（不含 `.md`），填后文章页右上角 `EN / 中文` 直接互切译文 |
+| `scripts` | 可选 | 本地交互脚本数组，仅允许 `assets/blog/*.js` 相对路径 |
+| `contact` | 可选 | 是否显示文末防爬虫邮箱交流卡（默认 `true`） |
 
-当前采用单行元数据格式，字段名使用上述固定英文名；文本用英文双引号，标签用 JSON 数组。正文放在第二条 `---` 之后。
+## 扩展排版组件（纯 Markdown 写法，无需写原始 HTML）
 
-`draft` 只控制是否进入网站。当前仓库是公开仓库，提交过的 Markdown 源文件和历史记录仍然公开；尚不适合公开的草稿先写在本地。
+### 1. 语义提示框（Callout）
 
-## 正文支持什么
+在引用块首行写入 `[!NOTE]`、`[!TIP]`、`[!QUESTION]`、`[!IMPORTANT]` 或 `[!WARNING]`（同行可加自定义标题）：
 
-- 二级及以下标题：`## 标题`、`### 小标题`。
-- 加粗、斜体、引用、编号列表、项目列表。
-- Markdown 表格和围栏代码块。
-- 链接、图片和普通文本网址。
+```markdown
+> [!QUESTION] 核心问题
+> 在架构还改得动的时候，哪些底层细节足以让我们改选另一个方案？
+```
 
-正文标题从二级开始，文章标题已由顶部的 `title` 自动显示。原始 HTML 按文字显示；当前未接入数学公式排版和评论系统。
+### 2. 实验 / 方法步骤卡（`:::steps`）
 
-图片放在 `public/assets/blog/`，在文章中写 `![图片说明](../assets/blog/文件名.png)`；建议使用英文文件名。文章正文中的相对链接以 `/blog/` 为起点。
+```markdown
+:::steps
+1. **先把答案藏起来。** 跑完所有候选方案的物理与热评估，筛选时只开放早期信息。
+2. **给不同方法同样的预算。** 对比不同早期代理指标的筛选结果。
+:::
+```
 
-## 本地预览
+### 3. 可折叠补充说明（`:::details`）
 
-首次运行：
+```markdown
+:::details 展开查看仿真参数与灵敏度分析
+这里可以放较长的参数表、推导或补充说明，不打断正文主线。
+:::
+```
+
+### 4. 交互式组件槽位（`:::widget`）
+
+保持 `markdown-it` 的 `html: false` 安全策略，交互图通过白名单槽位 + `public/assets/blog/widgets/*.js` 挂载，槽位内的 Markdown 自动作为无 JS 静态降级内容：
+
+```markdown
+:::widget stack-3d-thermal | 图 1：3D 堆叠顺序与核心散热路径 | 点击按钮切换堆叠方式，对比计算核心到散热顶盖的热阻路径。
+此处可放静态说明文字或静态 SVG 图，关闭脚本时仍可正常阅读。
+:::
+```
+
+在脚本中通过 `window.BlogWidgets.register('sram-redundancy', el => { ... })` 接管 `.widget-stage` 即可，配套按钮样式（`.widget-btn`、`.widget-controls`、`.widget-metrics`）已在 `blog.css` 中预置。
+
+### 5. 独立配图
+
+图片放 `public/assets/blog/`，单独成段的 `![图注说明](../assets/blog/fig.svg)` 会自动包裹为带边框与图注的 `<figure class="blog-figure">` 并开启懒加载。
+
+## 本地预览与发布前检查
 
 ```powershell
-npm ci
 npm run preview
 ```
 
-打开 `http://127.0.0.1:4173/blog/`。修改后重新运行预览命令。草稿不会生成网页；想本地检查排版，可暂时把本地文件改为 `draft: false`，发布前再确定是否提交。
-
-发布前检查：
+打开 `http://127.0.0.1:4173/blog/`（中文入口 `http://127.0.0.1:4173/zh/blog/`）。发布前运行静态自检：
 
 ```powershell
 npm run check
 ```
-
-文件名以 `_` 开头的模板始终被忽略；正常文章按日期倒序排列。将已发布文章改回草稿并重新发布后，网站会移除其页面，公开仓库历史仍保留原始提交。
